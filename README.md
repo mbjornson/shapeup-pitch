@@ -36,3 +36,8 @@ ln -s ~/Projects/shapeup-pitch ~/.claude/skills/shapeup-pitch
 ```
 
 Then in Claude Code: `/shapeup-pitch` or just ask to "write a pitch for ___".
+
+## Borrowed Ideas
+
+- ShapeUp and Pitch from Basecamp
+- The COMPANY.md, PRODUCT.md, and CUSTOMER.md were borrowed from Carl Velloti's(https://www.linkedin.com/in/carlvellotti/) excellent Claude Code for Product Managers.
