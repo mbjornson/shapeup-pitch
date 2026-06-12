@@ -22,11 +22,11 @@ A markdown pitch saved to `docs/pitches/<pitch-name>.md` in the working director
 
 On invocation the skill reads, if present in the working directory:
 
-- `docs/ABOUT.md` — company, roles, team, stakeholders
+- `docs/COMPANY.md` — company, roles, team, stakeholders
 - `docs/PRODUCT.md` — product description, design standards
-- `docs/CUSTOMER.md` — JTBD, unmet needs
+- `docs/CUSTOMER.md` — JTBD, unmet needs, personas
 
-Facts from these count as supplied evidence and are cited. Anything else missing is asked for (interactive) or marked `[NEEDS INPUT]` (autonomous). Unresolved technical risks are flagged `[UNRESOLVED]` for the betting table. The skill never invents evidence.
+Facts from these count as supplied evidence and are cited. If any are missing, the skill offers to create them: the files in `templates/` serve as interview guides — the skill asks for your real values and writes the docs from your answers (template example values are never copied in as data). Anything else missing is asked for (interactive) or marked `[NEEDS INPUT]` (autonomous). Unresolved technical risks are flagged `[UNRESOLVED]` for the betting table. The skill never invents evidence.
 
 ## Install
 

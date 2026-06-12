@@ -13,12 +13,14 @@ Turn a raw idea into a ShapeUp pitch: shaped enough to bet on, rough enough to l
 
 ## Process
 
-1. **Load context.** Read these from the working directory if they exist (skip silently if absent, but note missing ones in the pitch header):
-   - `docs/ABOUT.md` — company, your role, team, stakeholders → informs section 8 (alignment/partners)
+1. **Load context.** Read these from the working directory if they exist:
+   - `docs/COMPANY.md` — company, your role, team, stakeholders → informs section 8 (alignment/partners)
    - `docs/PRODUCT.md` — product description, design standards → informs sections 9 (affordances) and 11 (technical assumptions)
-   - `docs/CUSTOMER.md` — JTBD, unmet needs → informs sections 3–6 (problem, why it matters, impact, baseline)
+   - `docs/CUSTOMER.md` — JTBD, unmet needs, personas → informs sections 3–6 (problem, why it matters, impact, baseline)
 
    Facts from these files count as supplied evidence — cite the source file when you use one (e.g., "per docs/CUSTOMER.md"). They do not license inventing anything beyond what they say.
+
+   **Any of the three missing?** Offer to create them before writing the pitch. Templates live in the `templates/` directory next to this SKILL.md. To create one: use the template's headings and fields as an interview guide — ask the user for their real values (one batch per file), then write `docs/<NAME>.md` in their structure with the user's answers. The template's bracketed placeholders and example values show format only — NEVER copy template example content (metrics, numbers, competitor descriptions) into the user's docs as if it were their data. If the user declines, proceed and note the missing docs in the pitch header. Autonomous run: don't create files; note missing docs and continue.
 2. **Gather.** Check the input and context docs for: the raw idea, evidence the problem is real, current workarounds, appetite (time × people), dependencies/partners, known technical constraints. Ask for whatever is missing (one batch of questions, not a drip). Autonomous? Mark gaps `[NEEDS INPUT]` and continue.
 3. **Shape.** Solution at breadboard/fat-marker level: places, affordances, connections. No wireframes, no implementation detail.
 4. **Write** the pitch using the exact section list below — all 11, in order, none renamed, none merged.
@@ -42,7 +44,7 @@ Turn a raw idea into a ShapeUp pitch: shaped enough to bet on, rough enough to l
 ## Self-Check Before Delivering
 
 - [ ] All 11 sections present, in order
-- [ ] Every fact traceable to user input or a cited context doc (docs/ABOUT.md, docs/PRODUCT.md, docs/CUSTOMER.md) — zero invented numbers, quotes, or commitments
+- [ ] Every fact traceable to user input or a cited context doc (docs/COMPANY.md, docs/PRODUCT.md, docs/CUSTOMER.md) — zero invented numbers, quotes, or commitments
 - [ ] Appetite stated as fixed budget with variable scope, circuit breaker included
 - [ ] Every spotted hazard in section 11 paired with a patching decision, or flagged `[UNRESOLVED]`
 - [ ] "Why now" answered explicitly (section 4)
@@ -62,3 +64,4 @@ Turn a raw idea into a ShapeUp pitch: shaped enough to bet on, rough enough to l
 | Skipping partners/dependencies because the input didn't mention any | Absence of mention ≠ absence of dependencies. Ask, or flag as unknown. |
 | Appetite written as an estimate ("this should take ~3 weeks") | Appetite is the ceiling we choose. Write "we're willing to spend 3 weeks" and name what gets cut if it's tight. |
 | Over-specifying the solution (wireframes, schemas, week-by-week plans) | Shaped, not specified. The team building it makes those calls. |
+| Copying template example values (metrics, competitor blurbs) into the user's context docs | Templates are interview guides. Every value in docs/COMPANY|PRODUCT|CUSTOMER.md must come from the user's answers. |
